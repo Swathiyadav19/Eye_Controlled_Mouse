@@ -1,0 +1,64 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- Virtual Environments ----
+venv/
+ENV/
+env/
+.venv/
+
+# ---- Distribution / Packaging ----
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ---- Logs & Databases ----
+*.log
+*.pot
+*.pyc
+*.pyo
+*.sqlite3
+db.sqlite3
+
+# ---- IDE / Editor Specific ----
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Jupyter Notebooks ----
+.ipynb_checkpoints
+
+# ---- PyTest / Coverage ----
+.cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ---- MyPy / Pyre / Pylint ----
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+pylint-report.txt
